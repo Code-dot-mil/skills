@@ -8,11 +8,12 @@ with `gh auth login`. The importer prepares a local Git diff for review.
    to push the verified candidate's version tag, check the draft created by CI,
    and publish that draft. Confirm the published release has its Operator ZIP.
 2. **Import that exact tag.** From a fresh checkout of `skills`, create a branch
-   off `main` and run the importer. The example imports v1.3.0.
+   off `main` and run the importer. Set `tag` to the exact published release tag.
 
    ```sh
-   git switch -c operator-v1.3.0
-   python3 scripts/import-operator-release.py v1.3.0
+   tag=vX.Y.Z
+   git switch -c "operator-$tag"
+   python3 scripts/import-operator-release.py "$tag"
    git status --short
    git diff --stat
    ```
