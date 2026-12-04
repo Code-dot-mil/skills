@@ -3,6 +3,9 @@
 This repository hosts a maintained catalog of agent skills. The initial catalog and
 its four report pairs came from [SkLC main at `571ec49`](https://github.com/Code-dot-mil/SkLC/commit/571ec4990bff6591ddebbe1f3ccf869cca17ab83).
 
+See the [Operator release runbook](docs/operator-release.md) to install a published
+SkLC release and deploy the updated site.
+
 ## Publish to GitHub Pages
 
 1. In **Settings → Pages**, select **GitHub Actions** as the publishing source
